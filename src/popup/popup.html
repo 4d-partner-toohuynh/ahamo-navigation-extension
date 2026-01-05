@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ahamo Navigation</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <h1>Ahamo Navigation</h1>
+      <div class="env-tabs" id="envTabs">
+        <button class="env-tab active" data-env="production">Production</button>
+        <button class="env-tab" data-env="ft">FT</button>
+        <button class="env-tab" data-env="m">M</button>
+      </div>
+    </header>
+    
+    <main class="main">
+      <div class="status-bar" id="statusBar">
+        <span class="status-text" id="statusText">Ready</span>
+        <div class="progress-bar" id="progressBar" style="display: none;">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+      </div>
+      
+      <div class="action-bar" id="actionBar">
+        <div class="selection-info">
+          <span id="selectedCount">0</span> selected
+        </div>
+        <div class="action-buttons">
+          <button class="action-btn select-all-btn" id="selectAllBtn">Select All</button>
+          <button class="action-btn clear-btn" id="clearBtn">Clear</button>
+          <button class="action-btn open-btn" id="openSelectedBtn" disabled>Open Selected</button>
+        </div>
+      </div>
+      
+      <div class="refresh-bar" id="refreshBar">
+        <div class="refresh-info">
+          <span id="lastUpdated">Last updated: Never</span>
+        </div>
+        <div class="refresh-buttons">
+          <button class="refresh-btn" id="refreshIphoneBtn" title="Refresh iPhone list">Refresh iPhone</button>
+          <button class="refresh-btn" id="refreshAndroidBtn" title="Refresh Android list">Refresh Android</button>
+          <button class="refresh-btn refresh-all" id="refreshAllBtn" title="Refresh all devices">Refresh All</button>
+        </div>
+      </div>
+      
+      <div class="navigation-tree" id="navigationTree">
+        <!-- Navigation buttons will be dynamically generated -->
+      </div>
+    </main>
+    
+    <footer class="footer">
+      <div class="current-step" id="currentStep"></div>
+    </footer>
+  </div>
+  
+  <script src="popup.js"></script>
+</body>
+</html>

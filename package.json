@@ -1,0 +1,23 @@
+{
+  "name": "ahamo-navigation-extension",
+  "version": "1.0.0",
+  "description": "Chrome extension for automating navigation through ahamo application pages",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "clean": "rm -rf dist",
+    "generate-icons": "node generate-icons.js"
+  },
+  "keywords": ["chrome-extension", "ahamo", "automation", "navigation"],
+  "author": "4digit",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/chrome": "^0.1.32",
+    "canvas": "^3.2.0",
+    "copy-webpack-plugin": "^13.0.1",
+    "ts-loader": "^9.5.4",
+    "typescript": "^5.9.3",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}

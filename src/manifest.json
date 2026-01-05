@@ -1,0 +1,39 @@
+{
+  "manifest_version": 3,
+  "name": "Ahamo Navigation Automation",
+  "version": "1.0.0",
+  "description": "Automate navigation through ahamo application pages",
+  "permissions": [
+    "activeTab",
+    "tabs",
+    "scripting",
+    "storage"
+  ],
+  "host_permissions": [
+    "https://ahamo.com/*",
+    "https://ve.m.ahamo.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Ahamo Navigation"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://ahamo.com/*",
+        "https://ve.m.ahamo.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
